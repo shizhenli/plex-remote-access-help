@@ -14,7 +14,8 @@
 <meta name="description" content="{{ $pageDesc }}">
 {{ with .Params.keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
-{{ if not hugo.IsProduction }}<meta name="robots" content="noindex, nofollow">{{ else }}<meta name="robots" content="index, follow">{{ end }}
+{{ if eq .RelPermalink "/404.html" }}<meta name="robots" content="noindex, follow">
+{{ else if not hugo.IsProduction }}<meta name="robots" content="noindex, nofollow">{{ else }}<meta name="robots" content="index, follow">{{ end }}
 <meta property="og:title" content="{{ $pageTitle }}">
 <meta property="og:description" content="{{ $pageDesc }}">
 <meta property="og:url" content="{{ .Permalink }}">

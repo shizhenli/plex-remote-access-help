@@ -19,9 +19,9 @@ You are outside your home network, and Plex has switched to relay playback, but 
 
 Open the Plex client's playback info or dashboard while the stream is running. Look for "Relay" in the connection details. If it says "Indirect" or shows a relay server, that confirms the stream is not using a direct connection. A direct connection should show your server's public IP and port.
 
-## Check the Relay Bandwidth Limit
+## Confirm the Relay Limit and Lower Client Bitrate
 
-In Plex Media Server, go to Settings > Network and find the relay setting. Note the relay bandwidth limit. Plex Relay has a hard **2 Mbps maximum** for streams (for Plex Pass and Remote Watch Pass), so you cannot raise it to 3 Mbps or higher. The server setting can only lower the cap. If it is below 2 Mbps, set it to 2 Mbps; if it is already at 2 Mbps, reduce the client's remote quality below 2 Mbps and retest. For higher quality, enable a direct remote connection instead of relying on Relay.
+Plex Relay is capped at a **2 Mbps maximum** for streams (for Plex Pass and Remote Watch Pass). There is no server setting that raises it above 2 Mbps, so do not chase a higher Relay value. Lower the client's remote streaming quality to 2 Mbps or less and retest. For higher quality, enable a direct remote connection instead of relying on Relay.
 
 ## Test a Lower Bitrate
 

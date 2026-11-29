@@ -17,7 +17,7 @@ You are outside your home network, Plex shows relay playback, and the stream buf
 
 ## Confirm Relay Is Actually Active
 
-On the server, open Settings > Remote Access. If it shows "Not available outside your network" but playback still works remotely, you are on relay. Note the relay bitrate limit shown there. If it is below 2 Mbps, buffering is expected. Your first goal is to get a direct connection, not to tune the client.
+On the server, open Settings > Remote Access. If it shows "Not available outside your network" but playback still works remotely, you are on Relay. Relay is fixed at **2 Mbps maximum**, so do not look for a server-side setting that raises it. If you must use Relay, lower the client quality to 2 Mbps or lower; for higher quality, the first goal is a direct connection.
 
 ## Check Server Upload Speed
 

@@ -21,7 +21,7 @@ Open the Plex client's playback info (or the server dashboard) during playback. 
 
 ## Check the Relay Bandwidth Cap
 
-In Plex server settings, go to Network and find the relay bandwidth limit. Relay is capped at a **2 Mbps maximum** for streams (for Plex Pass and Remote Watch Pass), and the server setting can only lower that cap. It cannot be raised above 2 Mbps. A 1080p file needs far more than that, so buffering is expected. Note the cap value and plan a direct connection for higher quality.
+Plex Relay is capped at a **2 Mbps maximum** for streams (for Plex Pass and Remote Watch Pass). Do not look for a server-side Relay setting that raises it above 2 Mbps. If the stream must use Relay, lower the client's remote streaming quality to 2 Mbps or lower and retest. For higher quality, set up direct remote access.
 
 ## Test a Direct Connection
 

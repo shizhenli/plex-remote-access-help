@@ -15,9 +15,9 @@ category_slug: "remote-access-troubleshooting"
 
 You're trying to watch your Plex library remotely, but playback keeps buffering because it's routing through Plex Relay instead of a direct connection.
 
-## Check Relay Status and Bandwidth
+## Confirm Relay Status and the Fixed Cap
 
-Open Plex Web, go to Settings > Remote Access, and confirm whether "Relay" is enabled. If it's on, Plex falls back to relay when direct access fails. Next, check the relay bandwidth limit under Settings > Network > "Relay bandwidth limit." The default is 1 Mbps, which is too low for most video. Set it to 3 Mbps or higher, then save. If the value is already high, move on.
+Open Plex Web, go to Settings > Remote Access, and confirm whether "Relay" is enabled. If it is on, Plex falls back to Relay when direct access fails. Do not try to raise the Relay bandwidth limit: Plex Relay is capped at **2 Mbps maximum** for streams, and the server setting cannot be raised above that cap. If playback buffers, lower the remote stream quality in the client to 2 Mbps or lower. For higher quality, fix direct remote access instead of looking for a larger Relay allowance.
 
 ## Verify Server Upload Speed
 
@@ -29,11 +29,11 @@ During remote playback, open Plex Dashboard and look at the Now Playing section.
 
 ## Verification Test
 
-After making changes, play a remote video for two minutes. If buffering stops, relay is working within limits. If it persists, disable relay entirely (Settings > Network > uncheck "Enable Relay") and test direct remote access. If direct access also buffers, the issue is your upload speed or network, not relay.
+After making changes, play a remote video for two minutes. If buffering stops, Relay is working within its 2 Mbps limit and the lower client bitrate was enough. If it persists, check the direct path instead of changing the Relay cap: open Plex Settings > Remote Access, confirm the public port is reachable, and test from a different external network. If direct access also buffers, the issue is your upload speed or network, not Relay.
 
 ## Rollback Note
 
-If disabling relay breaks remote access completely, re-enable it and revert bandwidth to the previous value. Keep a note of original settings before changes.
+If the lower client quality or direct-access change makes playback worse, restore the previous client quality and Remote Access settings. Keep a note of the original values before changing them; do not restore any Relay value above 2 Mbps.
 
 If these steps don't resolve your **plex relay not working** issue,
 

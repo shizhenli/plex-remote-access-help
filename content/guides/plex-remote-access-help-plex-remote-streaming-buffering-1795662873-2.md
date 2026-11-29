@@ -25,7 +25,7 @@ Plex Relay is capped at a **2 Mbps maximum** for streams (for Plex Pass and Remo
 
 ## Test a Direct Connection
 
-On the client, disable relay by setting the server's remote access to require direct connection, or temporarily lower the remote stream quality below the relay cap. Play the same file again. If it plays without buffering at low quality, the relay cap is the bottleneck. If it still buffers, the issue is upstream bandwidth or the file's bitrate.
+The Relay toggle belongs to the Plex Media Server's Network settings, not the client, and turning Relay off does not create a direct connection. To test a direct path, fix Remote Access/port forwarding first and confirm the client's playback info says Direct; if it still says Relay/Indirect, the direct path is not established. While Relay is active, lower the client's remote quality to 2 Mbps or below for a usable comparison. If playback is smooth only at low quality, Relay capacity is the limit; if it buffers at low quality too, check server upload and the file bitrate.
 
 ## Verification Test
 
@@ -33,7 +33,7 @@ Play a short clip at a bitrate under the relay cap (for example, 720p at 1.5 Mbp
 
 ## Rollback and Recovery
 
-If changes make remote access worse, revert the relay setting to its previous value and restart the Plex server. For persistent relay buffering that survives these checks,
+If changes make remote access worse, revert the Remote Access or client-quality change to its previous value and restart the Plex server. For persistent relay buffering that survives these checks, include the playback-info connection type, tested bitrate, server upload speed, and Plex server version in your request.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
 

@@ -21,7 +21,7 @@ On the server, open Settings > Remote Access. If it shows "Not available outside
 
 ## Check Server Upload Speed
 
-Run a speed test on the server machine, not your phone. Upload must exceed the stream bitrate by at least 20 percent. If upload is 5 Mbps and the file is 8 Mbps, relay will buffer. Lower the remote quality in the client to 3 Mbps 720p and retest. If buffering stops, the cause is bandwidth, not Plex.
+Run a speed test on the server machine, not your phone. Upload must exceed the stream bitrate by at least 20 percent. If upload is 5 Mbps and the file is 8 Mbps, relay will buffer. If Relay is active, lower the remote quality in the client to **2 Mbps or lower** and retest; Relay cannot pass a higher bitrate. If buffering stops, the cause is bandwidth, not Plex.
 
 ## Verify Relay Status and Port Forwarding
 

@@ -21,7 +21,7 @@ Open the Plex client's playback info or dashboard while the stream is running. L
 
 ## Check the Relay Bandwidth Limit
 
-In Plex Media Server, go to Settings > Network and find the relay setting. Note the relay bandwidth limit. If it is set to 1 Mbps or 2 Mbps, that is often too low for the video bitrate you are playing. Raise it to a higher value, such as 3 Mbps or more, then save. Retry the same video. If buffering stops, the limit was the cause.
+In Plex Media Server, go to Settings > Network and find the relay setting. Note the relay bandwidth limit. Plex Relay has a hard **2 Mbps maximum** for streams (for Plex Pass and Remote Watch Pass), so you cannot raise it to 3 Mbps or higher. The server setting can only lower the cap. If it is below 2 Mbps, set it to 2 Mbps; if it is already at 2 Mbps, reduce the client's remote quality below 2 Mbps and retest. For higher quality, enable a direct remote connection instead of relying on Relay.
 
 ## Test a Lower Bitrate
 

@@ -17,7 +17,7 @@ You are outside your home network, Plex shows your server as available, but play
 
 ## Confirm the stream is actually using relay
 
-Open Plex Web on the remote device, start the problem video, and go to Settings > Dashboard. Under Now Playing, click the stream's info icon. If the connection line says Indirect or Relay, the buffer is caused by relay bandwidth limits, not your media file. Note the reported bitrate; relay typically caps around 1–2 Mbps, so any higher source will buffer.
+Open Plex Web on the remote device, start the problem video, and go to Settings > Dashboard. Under Now Playing, click the stream's info icon. If the connection line says Indirect or Relay, the buffer is caused by relay bandwidth limits, not your media file. Note the reported bitrate; Relay caps streams at 2 Mbps maximum, so any higher source will buffer.
 
 ## Check the server's remote access path
 

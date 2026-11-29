@@ -25,7 +25,7 @@ In Plex Media Server, go to Settings > Network and find the relay setting. Note 
 
 ## Test a Lower Bitrate
 
-If raising the relay limit does not help, lower the remote streaming quality in the client to 2 Mbps or 1.5 Mbps. Play for two minutes. If it plays smoothly, your upload speed or relay capacity is the bottleneck. This is a **plex remote streaming buffering** issue tied to bandwidth, not a server fault.
+If the relay limit is already at 2 Mbps and buffering continues, lower the remote streaming quality in the client to 2 Mbps or 1.5 Mbps. Play for two minutes. If it plays smoothly, your upload speed or the relay capacity available to your account is the bottleneck. This is a **plex remote streaming buffering** issue tied to bandwidth, not a server fault.
 
 ## Verification Test
 

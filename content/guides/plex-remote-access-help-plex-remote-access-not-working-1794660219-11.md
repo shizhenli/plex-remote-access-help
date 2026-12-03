@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Green but Playback Fails: Fix the Relay vs. Direct Connection Mismatch"
 description: "Plex shows remote access is available but playback fails on remote clients. Fix the relay vs. direct connection mismatch with focused checks and a verification test."
-seo_title: "Plex Remote Access Not Working: Green Status but Playback Fails"
+seo_title: "Plex Remote Access Green but Playback Fails: Fix the Relay vs. Direct Connection Mismatch"
 seo_description: "Plex shows remote access is available but playback fails on remote clients. Fix the relay vs. direct connection mismatch with focused checks and a verification test."
 keywords:
   - "plex remote access not working"

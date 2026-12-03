@@ -1,7 +1,7 @@
 ---
 title: "Jellyfin Remote Access Without Port Forwarding: When CGNAT Blocks the Port"
 description: "Stuck at the CGNAT blocks port forwarding step? Learn how to confirm CGNAT, test alternatives for jellyfin remote access without port forwarding, and recover safely."
-seo_title: "Jellyfin Remote Access Without Port Forwarding: CGNAT Fix"
+seo_title: "Jellyfin Remote Access Without Port Forwarding: When CGNAT Blocks the Port"
 seo_description: "Stuck at the CGNAT blocks port forwarding step? Learn how to confirm CGNAT, test alternatives for jellyfin remote access without port forwarding, and recover safely."
 keywords:
   - "jellyfin remote access without port forwarding"

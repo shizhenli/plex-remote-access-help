@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Shows Green but Playback Fails: Fix the Silent Relay Problem"
 description: "Plex remote access shows green but playback fails? Learn how to diagnose the silent relay issue and restore remote playback with clear, step-by-step checks."
-seo_title: "Plex Remote Access Not Working: Green Status but Playback Fails"
+seo_title: "Plex Remote Access Shows Green but Playback Fails: Fix the Silent Relay Problem"
 seo_description: "Plex remote access shows green but playback fails? Learn how to diagnose the silent relay issue and restore remote playback with clear, step-by-step checks."
 keywords:
   - "plex remote access not working"

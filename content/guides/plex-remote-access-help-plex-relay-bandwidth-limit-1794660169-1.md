@@ -1,7 +1,7 @@
 ---
 title: "Plex Relay Bandwidth Limit: Why Remote Playback Buffers and How to Fix It"
 description: "Remote Plex playback buffers through relay because the relay bandwidth limit caps throughput. Learn how to check the limit, interpret results, and verify a fix."
-seo_title: "Plex Relay Bandwidth Limit: Fix Remote Playback Buffering"
+seo_title: "Plex Relay Bandwidth Limit: Why Remote Playback Buffers and How to Fix It"
 seo_description: "Remote Plex playback buffers through relay because the relay bandwidth limit caps throughput. Learn how to check the limit, interpret results, and verify a fix."
 keywords:
   - "plex relay bandwidth limit"

@@ -1,7 +1,7 @@
 ---
 title: "Jellyfin Remote Access Without Port Forwarding When CGNAT Blocks the Plex Port"
 description: "When CGNAT blocks port forwarding for your Plex server, use this focused check to confirm the block and recover remote access without opening router ports."
-seo_title: "Jellyfin Remote Access Without Port Forwarding: CGNAT Fix"
+seo_title: "Jellyfin Remote Access Without Port Forwarding When CGNAT Blocks the Plex Port"
 seo_description: "When CGNAT blocks port forwarding for your Plex server, use this focused check to confirm the block and recover remote access without opening router ports."
 keywords:
   - "jellyfin remote access without port forwarding"

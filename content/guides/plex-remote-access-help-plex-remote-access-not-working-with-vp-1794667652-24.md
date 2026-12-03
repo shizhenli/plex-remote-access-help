@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Green but Playback Fails with VPN: Fix the Split-Tunnel Gap"
 description: "Plex shows remote access green but playback fails when a VPN is active. Learn the split-tunnel check, exact result interpretation, and a verification test to restore playback."
-seo_title: "Plex Remote Access Not Working with VPN: Green Status but Playback Fails"
+seo_title: "Plex Remote Access Green but Playback Fails with VPN: Fix the Split-Tunnel Gap"
 seo_description: "Plex shows remote access green but playback fails when a VPN is active. Learn the split-tunnel check, exact result interpretation, and a verification test to restore playback."
 keywords:
   - "plex remote access not working with vpn"

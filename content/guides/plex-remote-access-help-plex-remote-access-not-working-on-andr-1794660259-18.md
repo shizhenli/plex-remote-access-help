@@ -1,7 +1,7 @@
 ---
 title: "Android Playback Fails Despite Green Remote Access: Diagnose the Stream Path"
 description: "Plex remote access shows green but Android playback fails. Follow these checks to diagnose the stream path and restore playback without changing your server."
-seo_title: "Plex Remote Access Not Working on Android: Green Status but No Playback"
+seo_title: "Android Playback Fails Despite Green Remote Access: Diagnose the Stream Path"
 seo_description: "Plex remote access shows green but Android playback fails. Follow these checks to diagnose the stream path and restore playback without changing your server."
 keywords:
   - "plex remote access not working on android"

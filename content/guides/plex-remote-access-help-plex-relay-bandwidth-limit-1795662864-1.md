@@ -1,7 +1,7 @@
 ---
 title: "Plex Relay Buffering: Diagnose the Bandwidth Limit Before Blaming Your Connection"
 description: "Remote Plex playback keeps buffering through relay? Learn how to check the relay bandwidth limit, interpret results, and verify a fix without guessing."
-seo_title: "Plex Relay Bandwidth Limit: Fix Remote Playback Buffering"
+seo_title: "Plex Relay Buffering: Diagnose the Bandwidth Limit Before Blaming Your Connection"
 seo_description: "Remote Plex playback keeps buffering through relay? Learn how to check the relay bandwidth limit, interpret results, and verify a fix without guessing."
 keywords:
   - "plex relay bandwidth limit"

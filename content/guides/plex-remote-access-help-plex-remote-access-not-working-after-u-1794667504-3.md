@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Shows Green After Update but Playback Fails: A Step-by-Step Diagnosis"
 description: "Plex remote access shows green after an update, but remote clients can't play. Follow these focused checks to diagnose and restore playback."
-seo_title: "Plex Remote Access Not Working After Update: Green Status but Playback Fails"
+seo_title: "Plex Remote Access Shows Green After Update but Playback Fails: A Step-by-Step Diagnosis"
 seo_description: "Plex remote access shows green after an update, but remote clients can't play. Follow these focused checks to diagnose and restore playback."
 keywords:
   - "plex remote access not working after update"

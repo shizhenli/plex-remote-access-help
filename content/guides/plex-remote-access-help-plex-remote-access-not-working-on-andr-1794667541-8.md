@@ -1,7 +1,7 @@
 ---
 title: "Android Playback Fails When Plex Remote Access Shows Green: A Practical Fix"
 description: "Plex remote access shows green but Android playback fails? Follow these focused checks to diagnose and restore remote playback without guesswork."
-seo_title: "Plex Remote Access Not Working on Android: Green Status but No Playback"
+seo_title: "Android Playback Fails When Plex Remote Access Shows Green: A Practical Fix"
 seo_description: "Plex remote access shows green but Android playback fails? Follow these focused checks to diagnose and restore remote playback without guesswork."
 keywords:
   - "plex remote access not working on android"

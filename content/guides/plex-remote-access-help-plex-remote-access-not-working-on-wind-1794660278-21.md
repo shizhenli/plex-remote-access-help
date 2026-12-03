@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Green but Playback Fails on Windows: Check the Remote Client's Connection Path"
 description: "Plex shows remote access as available, but the remote client cannot play. Follow these focused checks to diagnose the connection path and restore playback."
-seo_title: "Plex Remote Access Not Working on Windows: Green Status, No Playback"
+seo_title: "Plex Remote Access Green but Playback Fails on Windows: Check the Remote Client's Connection Path"
 seo_description: "Plex shows remote access as available, but the remote client cannot play. Follow these focused checks to diagnose the connection path and restore playback."
 keywords:
   - "plex remote access not working on windows"

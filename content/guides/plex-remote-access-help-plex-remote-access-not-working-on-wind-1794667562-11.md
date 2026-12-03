@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Access Green on Windows but Playback Fails: Diagnose the Relay Path"
 description: "Plex shows remote access as available on your Windows server, yet remote clients cannot play. Follow a focused diagnosis of the relay path, verify with a controlled test, and recover safely."
-seo_title: "Plex Remote Access Not Working on Windows: Green Status, No Playback"
+seo_title: "Plex Remote Access Green on Windows but Playback Fails: Diagnose the Relay Path"
 seo_description: "Plex shows remote access as available on your Windows server, yet remote clients cannot play. Follow a focused diagnosis of the relay path, verify with a controlled test, and recover safely."
 keywords:
   - "plex remote access not working on windows"

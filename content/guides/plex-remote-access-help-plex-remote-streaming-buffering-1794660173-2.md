@@ -1,7 +1,7 @@
 ---
 title: "Plex Remote Streaming Buffering Through Relay: Diagnose and Fix"
 description: "Stop Plex remote streaming buffering when playback routes through relay. Follow these checks to confirm relay status, test direct connection, and recover playback."
-seo_title: "Fix Plex Remote Streaming Buffering When Playback Uses Relay"
+seo_title: "Plex Remote Streaming Buffering Through Relay: Diagnose and Fix"
 seo_description: "Stop Plex remote streaming buffering when playback routes through relay. Follow these checks to confirm relay status, test direct connection, and recover playback."
 keywords:
   - "plex remote streaming buffering"

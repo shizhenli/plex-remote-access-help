@@ -27,8 +27,6 @@ With Plex running, use an external port checker against your public IP and the P
 
 Ask your ISP for a public or static IPv4 address, or whether CGNAT can be removed on your plan. If that is not available, use a relay or tunnel service that does not require inbound port forwarding, and point Plex remote access through it. Keep a note of your original router WAN and forward settings so you can restore them if the ISP change is reversed. After any change, rerun the external port check before trusting the Plex status indicator.
 
-If the external check still fails after these steps,
+If the external check still fails after these steps, [ask for help](/#consult) with your WAN address, public address, and port-check result.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your WAN address, public address, and port-check result.

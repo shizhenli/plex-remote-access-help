@@ -35,8 +35,6 @@ After making changes, play a remote video for two minutes. If buffering stops, R
 
 If the lower client quality or direct-access change makes playback worse, restore the previous client quality and Remote Access settings. Keep a note of the original values before changing them; do not restore any Relay value above 2 Mbps.
 
-If these steps don't resolve your **plex relay not working** issue,
+If these steps don't resolve your **plex relay not working** issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -27,8 +27,6 @@ On the Android device, go to Plex Settings > Advanced > Allow Insecure Connectio
 
 After making changes, force-stop the Plex app on Android, reopen it, and play a short clip. If it plays, the fix is confirmed. If it still fails, revert the insecure connection setting to its original value and test again to avoid leaving a security gap.
 
-If these steps do not resolve your **plex remote access not working on android** issue,
+If these steps do not resolve your **plex remote access not working on android** issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) for a guided diagnosis.

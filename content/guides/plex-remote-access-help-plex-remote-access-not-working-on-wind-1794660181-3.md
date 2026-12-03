@@ -33,8 +33,6 @@ Play a short, low-bitrate video from the remote client. If it plays, remote acce
 
 ## Rollback note
 
-If you changed firewall rules or port forwarding during these steps, revert them before contacting support so the original state is preserved. For a guided diagnosis,
+If you changed firewall rules or port forwarding during these steps, revert them before contacting support so the original state is preserved. For a guided diagnosis, [ask for help](/#consult). If **plex remote access not working on windows** persists after these checks, the cause is likely upstream of the server.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult). If **plex remote access not working on windows** persists after these checks, the cause is likely upstream of the server.

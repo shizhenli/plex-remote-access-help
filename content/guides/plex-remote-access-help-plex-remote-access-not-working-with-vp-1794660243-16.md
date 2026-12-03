@@ -29,8 +29,6 @@ From the remote client with the VPN on, use a port-checking tool against your pu
 
 ## Rollback note
 
-If playback still fails after these changes, remove the split-tunnel exclusions and restart the VPN to return to your previous state before trying another fix. For a controlled diagnosis of **plex remote access not working with vpn**,
+If playback still fails after these changes, remove the split-tunnel exclusions and restart the VPN to return to your previous state before trying another fix. For a controlled diagnosis of **plex remote access not working with vpn**, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

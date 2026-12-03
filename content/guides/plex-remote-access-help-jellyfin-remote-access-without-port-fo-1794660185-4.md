@@ -31,8 +31,6 @@ For remote viewing without inbound ports, enable Plex Relay in Settings > Networ
 
 After enabling Relay or a tunnel, test playback on cellular data with Wi-Fi disabled. Success means the stream starts without a port-forward rule. If it fails, disable Relay or remove the tunnel client and restart the Plex service to return to the previous state before trying another method.
 
-If you need a controlled diagnosis of your exact setup,
+If you need a controlled diagnosis of your exact setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

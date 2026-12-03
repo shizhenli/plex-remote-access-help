@@ -33,8 +33,6 @@ With the Android device on mobile data, play a short clip. Success means video s
 
 ## Rollback and recovery
 
-Before changing router rules, export a screenshot of your current port forwarding entry. If a new rule makes things worse, restore the original entry and restart the Plex server service. For hands-on diagnosis,
+Before changing router rules, export a screenshot of your current port forwarding entry. If a new rule makes things worse, restore the original entry and restart the Plex server service. For hands-on diagnosis, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

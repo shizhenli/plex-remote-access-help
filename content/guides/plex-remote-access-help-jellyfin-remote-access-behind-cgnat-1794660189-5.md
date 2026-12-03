@@ -31,8 +31,6 @@ Do not keep changing router rules; they cannot override CGNAT. Instead, use a so
 
 Disconnect from Wi-Fi and open Jellyfin through the new private address. If the library loads and playback starts, remote access is restored. If it still fails, the tunnel or client is misconfigured.
 
-For a controlled diagnosis of your exact setup,
+For a controlled diagnosis of your exact setup, [ask for help](/#consult). This **jellyfin remote access behind cgnat** issue is common, and the checks above separate ISP limits from server misconfiguration.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult). This **jellyfin remote access behind cgnat** issue is common, and the checks above separate ISP limits from server misconfiguration.

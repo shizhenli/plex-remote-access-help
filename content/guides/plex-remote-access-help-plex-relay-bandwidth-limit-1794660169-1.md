@@ -27,8 +27,6 @@ Lower the remote playback quality to 720p or 1 Mbps in the client and retry. If 
 
 Re-run the same remote file at the original quality and watch the dashboard for at least two minutes. Stable playback with no repeated buffering means the fix holds. If raising the limit causes instability or your upload cannot support it, revert the setting to its previous value and keep clients on a lower remote quality. Document the original value before changing anything so rollback is one step.
 
-If the relay still buffers after these checks,
+If the relay still buffers after these checks, [ask for help](/#consult) with your dashboard readings and current limit value.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your dashboard readings and current limit value.

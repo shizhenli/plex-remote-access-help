@@ -29,8 +29,6 @@ After making changes, play a video remotely for at least two minutes. Monitor th
 
 ## Rollback and Recovery
 
-If lowering quality or toggling remote access doesn't help, revert any changes you made to avoid unintended side effects. For persistent issues, consider setting up manual port forwarding to bypass the relay entirely. If you need personalized guidance,
+If lowering quality or toggling remote access doesn't help, revert any changes you made to avoid unintended side effects. For persistent issues, consider setting up manual port forwarding to bypass the relay entirely. If you need personalized guidance, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

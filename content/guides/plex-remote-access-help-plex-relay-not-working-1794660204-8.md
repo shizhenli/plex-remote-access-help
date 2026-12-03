@@ -25,8 +25,6 @@ In Settings > Remote Access, click "Disable Relay" temporarily to see if direct 
 
 ## Rollback and Recovery
 
-If changes make things worse, re-enable relay and reset the client quality to original. Document the relay bitrate you observed. For a guided diagnosis of your specific **plex relay not working** scenario,
+If changes make things worse, re-enable relay and reset the client quality to original. Document the relay bitrate you observed. For a guided diagnosis of your specific **plex relay not working** scenario, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

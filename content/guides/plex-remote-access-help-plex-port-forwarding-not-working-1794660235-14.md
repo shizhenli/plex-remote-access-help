@@ -29,10 +29,8 @@ From outside your home network (mobile data, no VPN), open the Plex app or a bro
 
 ## Recovery and rollback
 
-If you added test forwards or firewall exceptions, remove them and restore your previous router settings. Then contact your ISP and ask for a public IPv4 address or CGNAT exemption; if unavailable, use Plex Relay as a temporary fallback. For a guided diagnosis,
+If you added test forwards or firewall exceptions, remove them and restore your previous router settings. Then contact your ISP and ask for a public IPv4 address or CGNAT exemption; if unavailable, use Plex Relay as a temporary fallback. For a guided diagnosis, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).
 
 If **plex port forwarding not working** persists after a public IP is assigned, recheck the forward and retest from mobile data.

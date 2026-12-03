@@ -31,8 +31,6 @@ After any change, test from outside your home network using mobile data. Open th
 
 If you added a port forwarding rule that cannot work, remove it to avoid confusion. Revert any manual port change in Plex back to automatic, then restart the Plex service. If you contacted your ISP for a public IP, confirm the change in writing before retesting.
 
-If these checks confirm CGNAT and you need a working path,
+If these checks confirm CGNAT and you need a working path, [ask for help](/#consult) to review your setup.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) to review your setup.

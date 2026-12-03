@@ -35,8 +35,6 @@ Play a 5-minute clip at 2 Mbps. If it plays without buffering, relay is working 
 
 If you changed port forwarding or relay settings and remote access breaks entirely, revert the last change and restart the Plex Media Server service. Do not stack changes.
 
-If relay buffering persists after these checks, the relay path itself is saturated. For a controlled diagnosis of your **plex remote streaming buffering**,
+If relay buffering persists after these checks, the relay path itself is saturated. For a controlled diagnosis of your **plex remote streaming buffering**, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

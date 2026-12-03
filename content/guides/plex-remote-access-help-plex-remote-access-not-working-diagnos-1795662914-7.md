@@ -31,8 +31,6 @@ After confirming the path, play a short, low-bitrate video from the remote clien
 
 If you changed router or firewall rules during diagnosis, revert them one at a time and retest. Keep a written log of each change so you can restore the last working state.
 
-If the path checks out but playback still fails,
+If the path checks out but playback still fails, [ask for help](/#consult) with your traceroute and port-check results.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your traceroute and port-check results.

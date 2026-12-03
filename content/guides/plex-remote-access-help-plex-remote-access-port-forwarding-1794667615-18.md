@@ -29,8 +29,6 @@ From a device outside your home network, use an online port checker against your
 
 ## Recover and next step
 
-Remove the unused port forward to avoid confusion, then ask your ISP for a public IPv4 address or switch to a connection that provides one. If that is not possible, use Plex Relay as a temporary fallback, noting it may limit quality. For a guided review,
+Remove the unused port forward to avoid confusion, then ask your ISP for a public IPv4 address or switch to a connection that provides one. If that is not possible, use Plex Relay as a temporary fallback, noting it may limit quality. For a guided review, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

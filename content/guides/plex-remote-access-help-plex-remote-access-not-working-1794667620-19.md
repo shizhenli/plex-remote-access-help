@@ -32,8 +32,6 @@ Disable Relay in Plex Settings > Network (set Relay to disabled), then retry pla
 
 ## Rollback and recovery
 
-If changes make remote access unavailable entirely, restore the previous port forward rule and re-enable Relay to regain basic connectivity. If direct playback still fails after these checks,
+If changes make remote access unavailable entirely, restore the previous port forward rule and re-enable Relay to regain basic connectivity. If direct playback still fails after these checks, [ask for help](/#consult) with your server logs and the connection type shown in Now Playing.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your server logs and the connection type shown in Now Playing.

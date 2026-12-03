@@ -29,8 +29,6 @@ Pause the VPN on the server, restart Plex Media Server, and try playback from th
 
 ## Rollback and recovery
 
-If split tunneling causes other apps to fail, revert the VPN to full tunnel mode, restart Plex, and confirm remote access still shows green. Then reapply the exclusion carefully. If playback remains broken,
+If split tunneling causes other apps to fail, revert the VPN to full tunnel mode, restart Plex, and confirm remote access still shows green. Then reapply the exclusion carefully. If playback remains broken, [ask for help](/#consult) before changing router or firewall rules.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) before changing router or firewall rules.

@@ -29,8 +29,6 @@ From a device outside your home network, such as a phone on cellular data, open 
 
 Ask your ISP for a public or static IP address, which removes the CGNAT layer. If that is unavailable, use a relay or tunnel service that does not require inbound port forwarding. Keep a note of your original router settings so you can restore them if you change ISPs or plans.
 
-If you need a guided review of your setup,
+If you need a guided review of your setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

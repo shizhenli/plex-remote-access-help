@@ -36,8 +36,6 @@ If you attempt a workaround and it fails, roll back by disabling the new service
 
 After implementing a workaround, test from an external network: open a browser and go to your Jellyfin URL (e.g., https://yourdomain.com). If the login page loads, remote access is restored. If not, recheck the tunnel or VPN settings.
 
-For personalized help with your setup,
+For personalized help with your setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

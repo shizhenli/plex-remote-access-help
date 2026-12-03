@@ -29,8 +29,6 @@ After any change, use an external port checker (from outside your network) to te
 
 ## Recovery and Next Steps
 
-If you confirmed CGNAT, roll back any half-created port forwarding rules to avoid conflicts. Contact your ISP and ask for a public IPv4 address or to disable CGNAT; if unavailable, consider a VPN with port forwarding or a relay service. For guided help with your specific setup,
+If you confirmed CGNAT, roll back any half-created port forwarding rules to avoid conflicts. Contact your ISP and ask for a public IPv4 address or to disable CGNAT; if unavailable, consider a VPN with port forwarding or a relay service. For guided help with your specific setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

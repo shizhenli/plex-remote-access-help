@@ -31,8 +31,6 @@ Disconnect the VPN on your server temporarily. From a remote network (mobile hot
 
 If changes break local access, revert split tunneling and port forwarding to previous settings. Restart Plex and your router. Document the working configuration before making further changes.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) with your VPN logs and Plex remote access screenshot.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your VPN logs and Plex remote access screenshot.

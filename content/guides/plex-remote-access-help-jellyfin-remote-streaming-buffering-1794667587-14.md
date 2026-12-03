@@ -31,8 +31,6 @@ After any change, play a remote video for at least two minutes. Watch the dashbo
 
 If you changed port forwarding or UPnP settings and remote access breaks entirely, revert those changes and confirm the relay still works as a fallback before continuing.
 
-If these steps do not resolve the buffering,
+If these steps do not resolve the buffering, [ask for help](/#consult) for a focused review of your setup.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) for a focused review of your setup.

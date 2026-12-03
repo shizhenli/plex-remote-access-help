@@ -31,8 +31,6 @@ From the remote client, play a short clip. Then, on the server, check Plex Setti
 
 ## Rollback note
 
-If playback worsens after changing split-tunnel rules, remove the Plex exclusions, restart the VPN client, and retest. This returns you to the prior state so you can try a different configuration. For a controlled diagnosis of **plex remote access not working with vpn**,
+If playback worsens after changing split-tunnel rules, remove the Plex exclusions, restart the VPN client, and retest. This returns you to the prior state so you can try a different configuration. For a controlled diagnosis of **plex remote access not working with vpn**, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

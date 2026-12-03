@@ -31,8 +31,6 @@ From the remote client, play a short low-bitrate clip. In the Plex dashboard, co
 
 If changes make things worse, revert the manual port and any firewall rule to their previous values, then restart the Plex server service. Re-enable Remote Access and confirm the original green status returns before retesting.
 
-If the client remains relayed after these checks,
+If the client remains relayed after these checks, [ask for help](/#consult) with your dashboard connection details.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your dashboard connection details.

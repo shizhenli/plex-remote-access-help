@@ -37,8 +37,6 @@ Do not delete your existing port-forward rule yet. Record the current Plex remot
 2. If not, use a relay or tunnel service that does not require inbound port forwarding.
 3. Recheck Plex remote access after each change.
 
-If a change makes things worse, restore the settings you recorded and re-test locally before continuing. For a guided diagnosis of your exact setup,
+If a change makes things worse, restore the settings you recorded and re-test locally before continuing. For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

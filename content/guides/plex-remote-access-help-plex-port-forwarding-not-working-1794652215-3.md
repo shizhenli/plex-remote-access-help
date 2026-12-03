@@ -29,8 +29,6 @@ From a device on mobile data (not your home Wi-Fi), open canyouseeme.org and tes
 
 ## Recovery and next steps
 
-If CGNAT is confirmed, contact your ISP and request a public or static IP, or ask whether they offer one. Until then, disable the manual port forward to avoid false expectations and use Plex Relay as a temporary fallback. If you need a guided diagnosis before changing ISP settings,
+If CGNAT is confirmed, contact your ISP and request a public or static IP, or ask whether they offer one. Until then, disable the manual port forward to avoid false expectations and use Plex Relay as a temporary fallback. If you need a guided diagnosis before changing ISP settings, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

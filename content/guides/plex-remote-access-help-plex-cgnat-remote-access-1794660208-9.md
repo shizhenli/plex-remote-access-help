@@ -27,8 +27,6 @@ After confirming CGNAT, test whether remote access works at all. Disable remote 
 ## Workarounds and Recovery
 Since port forwarding is impossible, use Plex Relay (enabled by default in Settings > Network) for remote access, though it's limited to 1 Mbps for free users. For full speed, consider a VPN with port forwarding or a reverse proxy tunnel. If you change ISP settings or move to a different network, re-run the checks above. To roll back, simply disable any workaround and return to direct connection once CGNAT is removed.
 
-If you need personalized guidance,
+If you need personalized guidance, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

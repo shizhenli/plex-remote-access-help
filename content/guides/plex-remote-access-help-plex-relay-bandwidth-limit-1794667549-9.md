@@ -29,8 +29,6 @@ Play a short clip at a known low bitrate remotely. Watch the dashboard for two m
 
 ## Rollback and recovery
 
-If raising the cap causes stutter elsewhere, return the relay bandwidth to its previous value and use a lower-bitrate version for remote viewing. For a guided review,
+If raising the cap causes stutter elsewhere, return the relay bandwidth to its previous value and use a lower-bitrate version for remote viewing. For a guided review, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

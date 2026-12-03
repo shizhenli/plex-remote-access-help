@@ -31,8 +31,6 @@ Interpretation: if the dashboard shows a stream bitrate above the relay cap, buf
 
 Re-enable relay after testing. For a permanent fix, set up port forwarding or use a VPN with direct access so relay isn't needed. If you changed quality settings, reset them to original after confirming the cause.
 
-If you're still stuck at the relay buffering step,
+If you're still stuck at the relay buffering step, [ask for help](/#consult) with your dashboard screenshot and test results.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) with your dashboard screenshot and test results.

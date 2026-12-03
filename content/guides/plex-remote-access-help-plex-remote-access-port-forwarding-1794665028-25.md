@@ -31,8 +31,6 @@ From a device on cellular data (not your home Wi-Fi), open a browser and visit `
 
 If you changed router settings while troubleshooting, restore the previous port forward rule or remove the test rule so your local network stays clean. Then contact your ISP and ask for a public IPv4 address or an alternative that supports inbound ports. If they cannot provide one, consider a relay or tunnel solution.
 
-If you need a guided next step,
+If you need a guided next step, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

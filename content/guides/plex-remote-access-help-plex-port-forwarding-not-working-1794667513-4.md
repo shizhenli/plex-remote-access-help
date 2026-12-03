@@ -27,8 +27,6 @@ Disable Wi-Fi on a phone and open your Plex server through the Plex app. If it f
 
 ## Recover without a public port
 
-Ask your ISP for a public or static IP; if they refuse, switch to a VPN or tunnel that provides a public relay, or use Plex Relay as a temporary fallback. Keep a copy of your original router rule so you can restore it if the ISP later assigns a public address. If you need a guided diagnosis,
+Ask your ISP for a public or static IP; if they refuse, switch to a VPN or tunnel that provides a public relay, or use Plex Relay as a temporary fallback. Keep a copy of your original router rule so you can restore it if the ISP later assigns a public address. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

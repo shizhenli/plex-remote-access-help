@@ -31,8 +31,6 @@ From the remote device, play a small file, not a 4K remux. If it starts within t
 
 ## Rollback note
 
-If changes make local playback worse, revert the port forward and re-enable Relay to return to the prior working state. For guided diagnosis,
+If changes make local playback worse, revert the port forward and re-enable Relay to return to the prior working state. For guided diagnosis, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

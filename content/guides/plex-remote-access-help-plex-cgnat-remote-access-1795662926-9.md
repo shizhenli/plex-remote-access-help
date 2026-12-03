@@ -27,8 +27,6 @@ After confirming CGNAT, test whether an external connection can reach your Plex 
 
 ## Rollback and Recovery
 
-If you changed router settings while testing, revert them to avoid conflicts. Then contact your ISP and ask for a public IPv4 address or a CGNAT opt-out. If that's not possible, consider a relay or VPN solution. For personalized guidance,
+If you changed router settings while testing, revert them to avoid conflicts. Then contact your ISP and ask for a public IPv4 address or a CGNAT opt-out. If that's not possible, consider a relay or VPN solution. For personalized guidance, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

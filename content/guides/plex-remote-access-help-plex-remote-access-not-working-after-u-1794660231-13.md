@@ -27,8 +27,6 @@ From the remote client, play a low-bitrate video. If it plays, the issue is band
 ## Rollback Note
 If the problem began right after the update, reinstall the previous Plex Media Server version from your package source, then retest. This often restores the expected behavior while a fix is pending.
 
-If these steps do not resolve your **plex remote access not working after update** situation,
+If these steps do not resolve your **plex remote access not working after update** situation, [ask for help](/#consult) for a guided diagnosis.
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -29,10 +29,8 @@ After confirming CGNAT, test remote access from outside your network. Use a mobi
 
 ## Recovery Options
 
-Since CGNAT blocks port forwarding, you need a workaround. Contact your ISP and request a public IP address; some provide it for a fee. If unavailable, use a VPN with port forwarding (like a personal VPN service) or a relay service such as Plex Relay (enabled in Plex settings, but limited bandwidth). After making changes, retest remote access. If you need further assistance,
+Since CGNAT blocks port forwarding, you need a workaround. Contact your ISP and request a public IP address; some provide it for a fee. If unavailable, use a VPN with port forwarding (like a personal VPN service) or a relay service such as Plex Relay (enabled in Plex settings, but limited bandwidth). After making changes, retest remote access. If you need further assistance, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).
 
 Rollback note: If you disable CGNAT workarounds, revert router changes to avoid conflicts.

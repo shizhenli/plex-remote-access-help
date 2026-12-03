@@ -33,8 +33,6 @@ After any change, stop the stream, wait ten seconds, and start it again. Watch t
 
 ## Rollback and Recovery
 
-If raising the relay limit causes other remote users to slow down, return it to the previous value. Then set the client to a lower quality as a temporary workaround. For a controlled diagnosis of your specific network,
+If raising the relay limit causes other remote users to slow down, return it to the previous value. Then set the client to a lower quality as a temporary workaround. For a controlled diagnosis of your specific network, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

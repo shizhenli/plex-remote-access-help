@@ -33,8 +33,6 @@ From cellular data (not home Wi-Fi), play a short clip in the Plex app. Success 
 
 ## Rollback note
 
-If changes make local access worse, revert the router forward and firewall edits to their previous values, then restart the Plex service. For guided diagnosis,
+If changes make local access worse, revert the router forward and firewall edits to their previous values, then restart the Plex service. For guided diagnosis, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

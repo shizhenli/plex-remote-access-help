@@ -29,10 +29,8 @@ From a mobile device on cellular data, open a browser and try to reach your Plex
 
 ## Recovery and workaround
 
-Roll back any recent router port-forward rules you added for Plex to avoid conflicts. Then contact your ISP and ask for a public IPv4 address or CGNAT exemption; note the request date. If that is unavailable, use Plex Relay as a temporary fallback, accepting lower quality, or set up a VPN with port forwarding. For a guided diagnosis of your exact setup,
+Roll back any recent router port-forward rules you added for Plex to avoid conflicts. Then contact your ISP and ask for a public IPv4 address or CGNAT exemption; note the request date. If that is unavailable, use Plex Relay as a temporary fallback, accepting lower quality, or set up a VPN with port forwarding. For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).
 
 Remember: **plex remote access behind cgnat** cannot be fixed by router settings alone until the ISP provides a public address or you use a relay or VPN.

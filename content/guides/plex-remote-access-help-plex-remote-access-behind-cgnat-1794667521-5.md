@@ -31,8 +31,6 @@ Ask your ISP for a public IPv4 address or a CGNAT opt-out; some provide this on 
 
 If a workaround breaks local access, revert the last change: remove the custom port forward or tunnel, set Plex back to automatic port mapping, and restart the service. Keep a note of your original settings so you can restore them quickly.
 
-If you need guided help confirming your CGNAT status or choosing a stable workaround,
+If you need guided help confirming your CGNAT status or choosing a stable workaround, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

@@ -27,8 +27,6 @@ Temporarily set a manual port forward in your router for the Plex port (e.g., 32
 
 If CGNAT is confirmed, contact your ISP and request a public IPv4 address or ask about CGNAT opt-out. If unavailable, use Plex Relay (enable Relay in Plex settings) as a fallback, though it may limit bandwidth. Alternatively, set up a VPN with port forwarding or use a reverse tunnel service. Document your original router settings before changes so you can roll back if needed.
 
-For personalized guidance on your setup,
+For personalized guidance on your setup, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

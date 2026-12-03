@@ -31,8 +31,6 @@ Disable Wi-Fi on a phone using cellular data, then open the Plex app and play a 
 
 If playback still fails after these steps, restore the previous router's port forwarding rule exactly as it was and retest. Keep a note of the working configuration before making further changes.
 
-If you need a guided review,
+If you need a guided review, [ask for help](/#consult).
 
 ![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
-
-[Ask for help](/#consult).

@@ -6,6 +6,7 @@ seo_description: "Remote Plex playback stuck on relay and buffering? Follow thes
 keywords:
   - "plex remote streaming buffering"
 date: 2026-11-29T09:05:52+08:00
+lastmod: 2026-11-29T21:23:41+08:00
 publishDate: 2026-11-29T09:05:52+08:00
 draft: false
 categories:

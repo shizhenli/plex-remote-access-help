@@ -1,81 +1,116 @@
 ---
-title: "Plex Remote Access Not Working: Diagnose the Path Before Changing Settings"
-seo_title: "Plex Remote Access Not Working: Diagnose the Path"
-description: "Plex remote access not working? Check remote video entitlements, CGNAT vs double NAT, direct/relay connections, Direct Play/transcoding, and client playback."
+title: "Plex Remote Access Not Working? Trace the Path Before Touching Settings"
+description: "Diagnose Plex remote access failures step by step: confirm the public IP, port mapping, relay state, and client path before changing router settings."
+seo_title: "Plex Remote Access Not Working: Trace the Path First"
+seo_description: "Diagnose Plex remote access failures step by step: confirm the public IP, port mapping, relay state, and client path before changing router settings."
 keywords:
   - "plex remote access not working"
-  - "plex remote access"
+date: "2026-11-13"
+publishDate: "2026-11-13"
+lastmod: "2026-12-20T03:00:00+08:00"
+draft: false
 categories:
   - "Remote Access Troubleshooting"
-date: 2026-11-13
-lastmod: 2026-11-13
+category_slug: "remote-access-troubleshooting"
 ---
 
-**plex remote access not working**. 
+When **plex remote access not working** appears as a green status light on the server while a client still cannot play, the most common root cause is a broken path between the internet and your server rather than a Plex setting. The path has three segments: the public address your ISP gives you, the port mapping on your router, and the client's route to that address. Until you know which segment fails, changing settings only adds variables.
 
-<p>Plex remote access fails at one of four layers: the Plex account entitlement, the Plex host, the router/ISP path, or the client playback decision. Test them in that order. Do not change the library or reinstall Plex until you know which layer fails.</p>
+## Quick triage: match the symptom to the failing segment
 
-<h2>1. Check the remote video entitlement first</h2>
-<p>Before changing a router, check whether the affected client is allowed to play video remotely at all. Plex’s official requirements apply to personal video streamed outside the server’s local network. For an affected app, at least one of these must be true:</p>
-<ul>
-  <li>The Plex Media Server admin account has an active Plex Pass.</li>
-  <li>Your Plex account has an active Plex Pass.</li>
-  <li>Your account has an active Remote Watch Pass.</li>
-</ul>
-<p>The restriction applies to personal video, not music streamed to Plexamp or photos in Plex Photos. Plex currently lists Android and iOS mobile, PlayStation, Plex for Windows/Mac/Linux, Roku, supported smart TVs, the web app, and Xbox as affected platforms; more apps may enforce the requirement later. Check the account actually signed in on the client, not only the server owner’s account.</p>
-<p>Official source: Requirements for Remote Playback of Personal Media. If the client is not entitled, fix the account/subscription first; port forwarding will not change the result. If it is entitled, continue to the network layers.</p>
+| Symptom / Signal | Likely Cause | First Check |
+| --- | --- | --- |
+| Plex shows Remote Access green, but remote playback fails | Port mapping or firewall allows the check but not media traffic, or the client is on a different route | Test from a cellular connection with Wi-Fi off, then compare with a manual port test |
+| Remote Access turns red or yellow within a minute | Port forward missing, wrong internal IP, or double NAT | Compare the router WAN IP with the public IP Plex reports |
+| Remote Access works, then drops after hours | DHCP lease change, CGNAT address rotation, or VPN reconnect | Check whether the server's LAN IP changed and whether a VPN is active |
+| Works on one device, fails on another | Client-side network, VPN on the phone, or relay bandwidth limits | Disable client VPN and retest; check the server's relay setting |
+| Remote Access cannot be enabled at all | CGNAT or ISP blocking inbound ports | Compare WAN IP to a public IP lookup; look for a 100.64.0.0/10 address |
 
-<h2>2. Record the exact failure</h2>
-<p>Open Plex Web → Settings → Remote Access. Write down the public address/port, whether it says Fully accessible, and the time. Then take the phone off Wi-Fi, use cellular, and try one title. “Works at home” is not a remote-access pass.</p>
+## Confirm the public address and the WAN address
 
-<h2>3. Separate double NAT from CGNAT</h2>
-<p>Double NAT is two NAT devices in your own path: for example, an ISP modem/router doing NAT and your own Wi-Fi router doing NAT again. The server’s router WAN address is a private address, but the internet sees a different public address. You can often fix this by putting one device in bridge mode or by forwarding the port through <em>both</em> NAT devices.</p>
-<p>CGNAT is NAT operated by the ISP for many customers. Your router may show a WAN address in the shared carrier range <code>100.64.0.0/10</code> — specifically <code>100.64.0.0–100.127.255.255</code> — while the public internet address is different. Port forwarding on your router cannot fix CGNAT. Ask the ISP for a public IPv4 address, or use a private path such as Tailscale or Plex Relay.</p>
-<p>Plex’s own troubleshooting article describes the same test: compare the router’s WAN/Internet address with the address shown by an external IP-check site. If they differ, suspect double NAT or CGNAT; a carrier-range address identifies CGNAT. Source: Plex: Troubleshooting Remote Access. The <code>100.64.0.0/10</code> range is defined in RFC 6598.</p>
+Start at the server. In Plex Web, open Settings > [your server] > Remote Access and note the public IP Plex reports and the internal IP and port it expects. Then check what your router actually holds as its WAN address. On most routers this is Status or WAN in the admin interface; on a Linux gateway, run:
 
-<h2>4. Check connection type separately from playback type</h2>
-<p>These are two different questions and must not be conflated:</p>
-<ul>
-  <li>Connection: Plex Dashboard may show <em>Direct</em> or <em>Indirect</em>. “Indirect” usually means the stream is going through Plex Relay (or another indirect path); it does not automatically mean the video is transcoding.</li>
-  <li>Playback — Direct Play: the client supports the file container, video codec, audio codec, resolution, and bitrate, so the file is sent as-is without changing the media.</li>
-  <li>Playback — Direct Stream: the client supports the video and audio streams but not the file container. The server extracts the original streams and repackages them into a compatible container on the fly. If only the container changes and the original video and audio streams are preserved, this is Direct Stream, not Transcode. A “partially transcoded direct stream” may convert only the audio while leaving the video untouched.</li>
-  <li>Playback — Transcode: the client cannot handle the video or audio stream, so the server converts the incompatible track (and may also change resolution or bitrate). This is the CPU-intensive case.</li>
-</ul>
-<p>In Plex Dashboard → Now Playing, read the connection field and the playback decision as separate facts. A relayed stream can still be Direct Play; a direct connection can still be Direct Stream or Transcode because of container, codec, subtitle, or client limits. A green Remote Access page is not acceptance, and “Direct” is not the same as “Direct Play.”</p>
-<p>Official definitions: Plex: Direct Play, Direct Stream, Transcoding Overview and Plex: Streaming Media — Direct Play and Direct Stream.</p>
+```bash
+ip -4 addr show
+curl -s https://ifconfig.me
+```
 
-<h2>5. Choose one path</h2>
-<p>Tailscale: install it on the Plex host and the client, sign into the same tailnet, and browse to the host’s Tailscale IP on port 32400. This avoids router changes but requires the Tailscale app on the client.</p>
-<p>Only run CLI commands on devices that actually provide a Tailscale command line: Windows, macOS, or Linux. Phones, tablets, TVs, and consoles use the app UI, not a shell. On a CLI-capable Plex host or client, verify the address and route with:</p>
-<pre><code>tailscale ip -4
-tailscale status
-tailscale ping &lt;peer-name-or-tailscale-ip&gt;</code></pre>
-<p>Use the <code>100.x.y.z</code> address returned by <code>tailscale ip -4</code> on the Plex host, and confirm the client appears in <code>tailscale status</code>. On a phone, use the Tailscale app’s device list and connection status instead. Tailscale CLI reference: Tailscale CLI documentation.</p>
-<p>Port forward: only when the ISP gives a real public IPv4 address. Reserve the host IP, forward TCP 32400 to it, and set the same public port in Plex. Never expose the whole PC.</p>
-<p>Reverse proxy: only when you need a hostname and HTTPS for several users. It adds DNS, certificate, and proxy layers; test it after the direct path works.</p>
+The first command shows local interfaces, the second shows the address the internet sees. If the router WAN address and the public address differ, something is translating between them. That is normal with CGNAT and with a second router in the chain. If the WAN address falls in 100.64.0.0/10, you are behind carrier-grade NAT and inbound port forwarding will not work no matter what you configure. The same conclusion applies when the WAN address is a private range such as 192.168.x.x or 10.x.x.x because of double NAT.
 
-<h2>6. Retest from outside</h2>
-<p>Use cellular data, play for at least two minutes, and check Plex Dashboard → Now Playing. Record two separate fields:</p>
-<ul>
-  <li>Connection: Direct or Indirect.</li>
-  <li>Playback: Direct Play, Direct Stream, or Transcode.</li>
-</ul>
-<p>Do not write “Direct” for both. A Direct connection with Direct Stream is a different result from Direct Play, and either can still be a problem if the client or network cannot sustain it. Also note the client app and account used. A green Remote Access page alone is not acceptance.</p>
+If you confirm CGNAT, stop editing port forwards. The recovery options are a public IP from your ISP, an IPv6 path if your ISP and router support it, or a relay or tunnel. The guide on [Plex port forwarding not working because of CGNAT](/guides/plex-remote-access-help-plex-port-forwarding-not-working-1794652215-3/) covers the confirmation steps and the recovery order.
 
-<h2>7. Rollback</h2>
-<p>Remove only the change you made: stop Tailscale, delete the one port-forward rule, or disable the proxy host. Confirm local playback still works. Keep a note of the original router/Plex values.</p>
+## Verify the port mapping end to end
 
-<h2>Need help with your exact path?</h2>
-<p>If the entitlement is active and the path is still unclear, send the Plex host OS, client device, connection type, playback type, and what happens on cellular. Do not send passwords.</p>
-<p><a href="/#consult">Request a quote for your Plex setup</a></p>
+Once the WAN address matches the public address, check the mapping itself. The forward must point from the router's external port to the server's current LAN IP and the port Plex listens on. In Plex, enable Manually specify public port and pick a port above 1024 that is not used by another service. Then create the forward, for example external 32400 to internal 192.168.1.50:32400, TCP only.
 
-<h2>Sources</h2>
-<ul>
-  <li>Plex: Requirements for Remote Playback of Personal Media</li>
-  <li>Plex: Troubleshooting Remote Access</li>
-  <li>Plex: Remote Streaming (Setting Up Remote Access)</li>
-  <li>Plex: Direct Play, Direct Stream, Transcoding Overview</li>
-  <li>Plex: Streaming Media — Direct Play and Direct Stream</li>
-  <li>RFC 6598: Shared Address Space (100.64.0.0/10)</li>
-  <li>Tailscale CLI documentation</li>
-</ul>
+Test from outside your network, not from a machine inside it. A phone on cellular data is the simplest test. Open a browser and request the server's public address and port:
+
+```bash
+curl -v http://203.0.113.10:32400/identity
+```
+
+A response containing a machine identifier means the path reaches Plex. A timeout or connection refused means the forward, the firewall, or the ISP is blocking. On Windows, confirm the Plex Media Server rule is allowed in Windows Defender Firewall for the Private profile; on Linux, check the local firewall:
+
+```bash
+sudo ufw status verbose
+sudo firewall-cmd --list-all
+```
+
+If the forward is correct but the test still fails, check for a second NAT layer. A modem in router mode in front of your own router creates two hops, and the forward must exist on both or the modem must be put in bridge mode.
+
+## Read the logs before changing anything else
+
+Plex writes connection and relay decisions to its logs. The location depends on the platform:
+
+- Windows: `%LOCALAPPDATA%\Plex Media Server\Logs\Plex Media Server.log`
+- macOS: `~/Library/Logs/Plex Media Server/Plex Media Server.log`
+- Linux: `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Logs/Plex Media Server.log`
+
+Search for the remote access and relay lines:
+
+```bash
+grep -iE "remote access|relay|NAT|port" "Plex Media Server.log" | tail -n 50
+```
+
+Lines showing a relay connection mean the direct path failed and Plex fell back. Relay works but is bandwidth-limited, which explains buffering or failed playback on large files. If the log shows the server publishing a private address, the WAN check above is the place to return.
+
+## Safe repair sequence and verification
+
+Change one thing at a time and record the previous value so you can roll back.
+
+1. Back up the router configuration from its admin interface before editing port forwards or DHCP reservations.
+2. Reserve the server's LAN IP in DHCP so the forward does not break when the lease renews.
+3. Set the manual public port in Plex and save.
+4. Create or correct the single TCP forward on the router.
+5. Disable any VPN client on the server during the test; a VPN that routes all traffic will hide the real WAN address.
+6. Retest from cellular data with Wi-Fi off.
+
+The verification pass condition is specific: the Remote Access page stays green for at least five minutes, the external `curl` request returns the identity response, and a remote client plays a file without the relay indicator. If all three hold, the path is working. If the status is green but playback still fails, the problem is likely client-side or relay-related; the guide on [Plex remote access not working after a router change](/guides/plex-remote-access-help-plex-remote-access-not-working-after-r-1794652208-1/) walks through that case.
+
+To roll back, restore the saved router configuration, return the Plex manual port to its previous value or disable it, and remove the DHCP reservation if you added one. Restoring the router config is faster and safer than reversing each edit by hand.
+
+## Client-specific checks: iPhone, Windows, and VPN
+
+When the server path tests clean but one device still fails, isolate the client. On iPhone, turn off Wi-Fi and any VPN profile under Settings > VPN, then retry; iOS VPNs often route traffic in ways that break the direct connection. On Windows, check that the client is not on a guest network with client isolation and that its firewall is not blocking outbound connections to the Plex port. If a VPN is active on either side, test with it off first, then configure split tunneling so Plex traffic bypasses the tunnel.
+
+If the client falls back to relay and buffers, review the relay settings and bandwidth limits. The guide on [Plex relay not working](/guides/plex-remote-access-help-plex-relay-not-working-1794660204-8/) covers relay diagnosis and when to disable it.
+
+![Phone playing a video beside a laptop during a Plex remote access test](/images/plex-service-test.webp "Plex remote access playback test")
+
+## FAQ
+
+### Why does Plex show Remote Access green but remote playback still fails?
+The green status only confirms Plex could reach its own check endpoint through the mapping. Media playback uses a separate connection and can fail because of client-side VPNs, firewall rules that allow the check but not the stream, or relay fallback with a bandwidth cap. Test from cellular data and check the logs for relay lines.
+
+### Can I fix Plex remote access behind CGNAT without a public IP?
+Not with port forwarding. CGNAT means the ISP shares one public address across many customers, so inbound ports cannot reach your router. Options are requesting a public IP, using IPv6 if supported, or relying on relay or a tunnel. Confirm the WAN address first before spending time on router settings.
+
+### Why did remote access stop working after I changed my router?
+A new router means a new WAN address, a new DHCP range, and no port forwards. Recreate the forward, reserve the server's LAN IP, and set the manual port in Plex. If the status is green but playback fails, check the client path and relay state.
+
+### Does a VPN on the Plex server break remote access?
+Yes, if it routes all traffic. The server then presents the VPN's address as its WAN address, and inbound connections do not reach it. Disable the VPN during testing, then use split tunneling or a VPN with port forwarding if you need it running.
+
+## When the path is complex
+
+If you have multiple routers, a modem in router mode, CGNAT, and a VPN in the same network, the variables multiply. The [diagnostic kit](/diagnostic-kit/) is built for those environments and helps you capture the WAN address, port test, and log evidence in one pass. If you would rather walk through it with someone, you can [request a consult](/#consult) and bring the outputs from the checks above.

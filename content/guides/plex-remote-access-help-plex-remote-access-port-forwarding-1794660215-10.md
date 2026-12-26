@@ -1,13 +1,13 @@
 ---
 title: "CGNAT Blocks Plex Port Forwarding: Confirm the ISP Limit and Recover"
 description: "Confirm whether CGNAT is blocking your Plex port forward, read the WAN address correctly, and restore remote access with a verified fallback path."
-seo_title: "CGNAT Blocks Plex Port Forwarding: Confirm It, Then Recover Access"
+seo_title: "Plex Port Forwarding Blocked by CGNAT: Recovery Guide"
 seo_description: "Confirm whether CGNAT is blocking your Plex port forward, read the WAN address correctly, and restore remote access with a verified fallback path."
 keywords:
   - "plex remote access port forwarding"
 date: "2026-11-17T09:18:00+08:00"
 publishDate: "2026-11-17T09:18:00+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Remote Access Troubleshooting"
